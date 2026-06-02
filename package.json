@@ -1,0 +1,12 @@
+{
+  "name":"vargas-binderbyte-ready",
+  "main":"src/index.js",
+  "scripts":{"start":"node src/index.js"},
+  "dependencies":{
+    "@supabase/supabase-js":"^2.56.0",
+    "axios":"^1.11.0",
+    "dotenv":"^17.2.0",
+    "node-cron":"^4.2.1",
+    "telegraf":"^4.16.3"
+  }
+}
